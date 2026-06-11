@@ -1,0 +1,232 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>南宁 · 风景美食</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page-detail {
+    min-height: 100vh;
+    background: linear-gradient(180deg,#fff8f0 0%,#fff 100%);
+}
+
+.d-header {
+    padding: 100px 24px 50px;
+    text-align: center;
+    background: linear-gradient(135deg,#fff3e0 0%,#ffe0b2 40%,#ffcc80 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.d-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 30%,rgba(255,255,255,0.5),transparent 60%);
+    pointer-events: none;
+}
+
+.d-header h1 {
+    font-size: clamp(1.8rem,4vw,2.6rem);
+    font-weight: 700;
+    color: #e65100;
+    position: relative;
+    z-index: 1;
+}
+
+.d-header .sub {
+    color: #bf360c;
+    opacity: 0.7;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+.d-header .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.88rem;
+    color: #ef6c00;
+    margin-bottom: 16px;
+    transition: all 0.3s;
+    position: relative;
+    z-index: 1;
+}
+
+.d-header .back:hover {
+    gap: 12px;
+    color: #e65100;
+}
+
+.d-body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+.item-card {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    margin-bottom: 36px;
+    background: rgba(255,243,224,0.35);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+    border-left: 4px solid #ffcc80;
+    transition: all 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+
+.item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.1);
+    border-left-color: #ffcc80;
+}
+
+.item-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.item-card .img-wrap {
+    flex: 0 0 280px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.item-card .img-wrap img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.item-card:hover .img-wrap img {
+    transform: scale(1.06);
+}
+
+.item-card .text {
+    flex: 1;
+}
+
+.item-card .text h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #37474f;
+    margin-bottom: 8px;
+}
+
+.item-card .text h3 .tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 20px;
+    background: #fff3e0;
+    color: #e65100;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.item-card .text p {
+    color: #78909c;
+    font-size: 0.88rem;
+    line-height: 1.9;
+}
+
+.d-footer {
+    text-align: center;
+    padding: 10px 24px 50px;
+}
+
+.d-footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    border: 1.5px solid #ffe0b2;
+    color: #ef6c00;
+    background: #fff;
+}
+
+.d-footer a:hover {
+    gap: 12px;
+    background: #fff3e0;
+    border-color: #ffcc80;
+    transform: translateY(-2px);
+}
+
+@media(max-width:768px) {
+    .item-card {
+        flex-direction: column !important;
+        padding: 20px;
+    }
+    .item-card .img-wrap {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .item-card .img-wrap img {
+        height: 200px;
+    }
+}
+</style>
+</head>
+<body>
+<div class="page-detail">
+<div class="d-header">
+<a class="back" href="index.html#nn">返回南宁</a>
+<h1>🍜 南宁 · 风景美食</h1>
+<p class="sub">品味绿城南宁的舌尖盛宴</p>
+</div>
+<div class="d-body">
+
+<div class="item-card">
+<div class="img-wrap"><img src="./nanning/老友粉.jpg" alt="老友粉"></div>
+<div class="text">
+<h3>老友粉 <span class="tag">城市名片</span></h3>
+<p>老友粉是南宁最著名的小吃，被称为南宁的"灵魂美食"。用豆豉、酸笋、辣椒大火爆炒出浓郁香气，再加入高汤和米粉煮制，酸辣鲜香、层次丰富。相传源于一位老者感冒时，朋友用酸辣米粉为其驱寒，从此“老友”之名传遍邕城。一碗热腾腾的老友粉下肚，酸辣开胃、酣畅淋漓，是南宁人一天最好的开始。</p>
+</div>
+</div>
+
+<div class="item-card">
+<div class="img-wrap"><img src="./nanning/生榨米粉.jpg" alt="生榨米粉"></div>
+<div class="text">
+<h3>生榨米粉 <span class="tag">传统手艺</span></h3>
+<p>生榨米粉是南宁最具特色的传统米粉之一，以其独特的微酸风味而闻名。采用新鲜米浆现场榨制而成，米粉细滑爽口，带着淡淡的发酵酸香。配上浓稠的肉末酱汁、脆皮锅烧、酸豆角，再撒上一把葱花和花生碎，口感丰富层次分明。这种“酸馊味”正是老南宁人最迷恋的记忆味道。</p>
+</div>
+</div>
+
+<div class="item-card">
+<div class="img-wrap"><img src="./nanning/酸嘢.jpg" alt="酸嘢"></div>
+<div class="text">
+<h3>酸嘢（水果酸） <span class="tag">特色小吃</span></h3>
+<p>酸嘢是南宁最具代表性的街头小吃之一，将各种时令水果和蔬菜用米醋、白糖、辣椒腌制而成。青芒果、木瓜、萝卜、黄瓜等经过腌制后，酸甜脆爽、开胃解腻。最特别的是还会加入辣椒粉和甘草粉，酸甜辣咸多种风味在口中交织，令人回味无穷。在南宁的街头巷尾，随处可见酸嘢摊，是当地人最爱的休闲零食。</p>
+</div>
+</div>
+
+</div>
+<div class="d-footer">
+<a href="index.html#nn">返回首页</a>
+</div>
+</div>
+</body>
+</html>
+

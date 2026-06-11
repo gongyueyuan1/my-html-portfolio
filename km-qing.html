@@ -1,0 +1,240 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>昆明 · 风土人情</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.page-detail {
+    min-height: 100vh;
+    background: linear-gradient(180deg,#f0f9ff 0%,#fff 100%);
+}
+
+.d-header {
+    padding: 100px 24px 50px;
+    text-align: center;
+    background: linear-gradient(135deg,#e1f5fe 0%,#b3e5fc 40%,#81d4fa 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.d-header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 20% 30%,rgba(255,255,255,0.5),transparent 60%);
+    pointer-events: none;
+}
+
+.d-header h1 {
+    font-size: clamp(1.8rem,4vw,2.6rem);
+    font-weight: 700;
+    color: #01579b;
+    position: relative;
+    z-index: 1;
+}
+
+.d-header .sub {
+    color: #01579b;
+    opacity: 0.65;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+.d-header .back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.88rem;
+    color: #0277bd;
+    margin-bottom: 16px;
+    transition: all 0.3s;
+    position: relative;
+    z-index: 1;
+}
+
+.d-header .back:hover {
+    gap: 12px;
+    color: #01579b;
+}
+
+.d-body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+
+.item-card {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    margin-bottom: 36px;
+    background: rgba(225,245,254,0.35);
+    border-radius: 24px;
+    padding: 28px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+    border-left: 4px solid #81d4fa;
+    transition: all 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+}
+
+.item-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.1);
+    border-left-color: #81d4fa;
+}
+
+.item-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.item-card .img-wrap {
+    flex: 0 0 280px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.item-card .img-wrap img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s;
+}
+
+.item-card:hover .img-wrap img {
+    transform: scale(1.06);
+}
+
+.item-card .text {
+    flex: 1;
+}
+
+.item-card .text h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #37474f;
+    margin-bottom: 8px;
+}
+
+.item-card .text h3 .tag {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 3px 12px;
+    border-radius: 20px;
+    background: #e1f5fe;
+    color: #01579b;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.item-card .text p {
+    color: #78909c;
+    font-size: 0.88rem;
+    line-height: 1.9;
+}
+
+.d-footer {
+    text-align: center;
+    padding: 10px 24px 50px;
+}
+
+.d-footer a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 36px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    border: 1.5px solid #b3e5fc;
+    color: #0277bd;
+    background: #fff;
+}
+
+.d-footer a:hover {
+    gap: 12px;
+    background: #e1f5fe;
+    border-color: #81d4fa;
+    transform: translateY(-2px);
+}
+
+@media(max-width:768px) {
+    .item-card {
+        flex-direction: column !important;
+        padding: 20px;
+    }
+    .item-card .img-wrap {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+    .item-card .img-wrap img {
+        height: 200px;
+    }
+}
+</style>
+</head>
+<body>
+<div class="page-detail">
+<div class="d-header">
+<a class="back" href="index.html#km">返回昆明</a>
+<h1>🌻 昆明 · 风土人情</h1>
+<p class="sub">感受春城昆明的多彩民族风情</p>
+</div>
+<div class="d-body">
+
+<div class="item-card">
+<div class="img-wrap"><img src="./kunming/云南民族村.jpg" alt="云南民族村"></div>
+<div class="text">
+<h3>云南民族村 <span class="tag">民族文化</span></h3>
+<p>云南民族村是了解云南26个少数民族的绝佳场所。白族扎染、彝族火把、傣族泼水、纳西古乐......一天走遍彩云之南。村内按1:1比例建造了各民族特色村寨，每个村寨都有本民族的青年男女表演传统歌舞和展示手工艺。在这里，你可以亲手体验扎染、学习跳彝族左脚舞、品尝各民族的特色小吃，沉浸式感受云南多元文化的魅力。</p>
+</div>
+</div>
+
+<div class="item-card">
+<div class="img-wrap"><img src="./kunming/翠湖公园.jpg" alt="翠湖公园"></div>
+<div class="text">
+<h3>翠湖公园 <span class="tag">城市名片</span></h3>
+<p>翠湖公园是昆明人的心之所向，这座百年园林位于城市中心。每年冬季，上万只红嘴鸥从西伯利亚飞来越冬，漫天飞舞的景象是昆明最温暖的一道风景线。市民和游客争相投喂这些白色小精灵，红嘴鸥在海鸥老人的雕像旁翩翩起舞。湖边的茶馆里，老人们下棋聊天，一派悠闲祥和，这就是昆明“慢生活”的真实写照。</p>
+</div>
+</div>
+
+<div class="item-card">
+<div class="img-wrap"><img src="./kunming/陆军讲武堂.jpg" alt="陆军讲武堂"></div>
+<div class="text">
+<h3>云南陆军讲武堂 <span class="tag">历史遗迹</span></h3>
+<p>云南陆军讲武堂是中国近代史上著名的军事院校，与保定军校、黄埔军校并称三大军校。这座米黄色的百年建筑见证了风云变幻的中国近代史，朱德、叶剑英等革命先驱曾在此学习。如今，讲武堂旧址已成为博物馆，展厅内陈列着珍贵的历史照片和文物，每一件展品都诉说着那段波澜壮阔的岁月。建筑本身也是拍照打卡的热门地点。</p>
+</div>
+</div>
+
+<div class="item-card">
+<div class="img-wrap"><img src="./kunming/斗南花市.jpg" alt="斗南花市"></div>
+<div class="text">
+<h3>斗南花市 <span class="tag">鲜花海洋</span></h3>
+<p>斗南花市是亚洲最大的鲜切花交易市场，每天有上千万枝鲜花交易。走进花市大厅，五彩斑斓的花海让人目不暇接，玫瑰、百合、康乃馨、向日葵......各种鲜花琳琅满目。鲜花不仅价格便宜，而且品种多样。晚上的拍卖市场更是热闹非凡，来自全国各地的花商在此竞拍。昆明人习惯买一束鲜花装点生活，斗南花市就是这座城市浪漫气质的最好体现。</p>
+</div>
+</div>
+
+</div>
+<div class="d-footer">
+<a href="index.html#km">返回首页</a>
+</div>
+</div>
+</body>
+</html>
+
