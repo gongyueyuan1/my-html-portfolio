@@ -1,20 +1,147 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=>, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>探索西南 · 旅游分享</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>GongYueyuan's Portfolio</h1>
-    <h2>I'm a student</h2>
-    <hr />
-    <h3><a href="./public/movie-ranking.html">Movie Ranking Project</a></h3>
-    <img src="./assets/images/movie-ranking.png" height="200" alt="movie ranking project" \>
-    <h3><a href="./public/birthday-invite.html">Birthday Invite Project</a></h3>
-    <img src="./assets/images/birthday-cake.png" height="200" alt="birthday invite project" \>
-    <hr />
-    <a href="./public/about.html">About Me</a>
-    <a href="./public/contact.html">Contact Me</a>
+<nav class="top-nav">
+<div class="nav-inner">
+<span class="nav-logo">🌎 探索西南</span>
+<div class="nav-links">
+<a href="#nn"><span class="dot" style="background:#ffa726"></span>南宁</a>
+<a href="#lj"><span class="dot" style="background:#ab47bc"></span>丽江</a>
+<a href="#bn"><span class="dot" style="background:#66bb6a"></span>西双版纳</a>
+<a href="#km"><span class="dot" style="background:#42a5f5"></span>昆明</a>
+</div>
+</div>
+</nav>
+<section class="hero" id="top">
+<div class="hero-bg-slide" style="background-image:url('nanning/南宁.jpg')"></div>
+<div class="hero-bg-slide" style="background-image:url('lijiang/丽江古城.jpg')"></div>
+<div class="hero-bg-slide" style="background-image:url('xishuangbanna/告庄.jpg')"></div>
+<div class="hero-bg-slide" style="background-image:url('kunming/昆明.jpg')"></div>
+<div class="hero-content">
+<h1>探索 <span class="gradient-text">西南</span> 之美</h1>
+<p>从春城昆明到绿城南宁，从雪山丽江到雨林版纳<br>一场穿越风物与美食的旅行</p>
+<div class="hero-scroll"><span>↓ 滑动探索</span></div>
+</div>
+</section>
+
+<div class="city-gradient-wrap">
+
+<section class="city-section" id="nn">
+<div class="city-inner">
+<div class="city-header">
+<span class="city-icon">🎯</span>
+<h2>南宁 · Nanning</h2>
+<p class="city-subtitle">绿城 · 壮乡风情</p>
+</div>
+<div class="city-content">
+<div class="city-image">
+<img src="./nanning/南宁.jpg" alt="南宁">
+</div>
+<div class="city-info">
+<h3 style="color:#e65100">南宁</h3>
+<p>广西首府，半城绿树半城楼。四季常青，民族风情浓郁，是体验壮乡文化与东南亚风情的理想之地。</p>
+<div class="city-tags">
+<span>🌳 青秀山</span><span>🍜 老友粉</span><span>🎪 壮族文化</span><span>🌃 三街两巷</span>
+</div>
+<div class="city-buttons">
+<a href="nn-qing.html" class="btn-primary nn-btn">🎮 风土人情 →</a>
+<a href="nn-food.html" class="btn-secondary nn-btn-s">🍜 风景美食 →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="city-section" id="lj">
+<div class="city-inner">
+<div class="city-header">
+<span class="city-icon">🌸</span>
+<h2>丽江 · Lijiang</h2>
+<p class="city-subtitle">雪山下的纳西古都</p>
+</div>
+<div class="city-content">
+<div class="city-image">
+<img src="./lijiang/丽江古城.jpg" alt="丽江">
+</div>
+<div class="city-info">
+<h3 style="color:#6a1b9a">丽江</h3>
+<p>世界文化遗产丽江古城，玉龙雪山下的浪漫之城。小桥流水、纳西古乐、东巴文化，处处是诗与远方。</p>
+<div class="city-tags">
+<span>🏰 丽江古城</span><span>⛰️ 玉龙雪山</span><span>🎶 东巴文化</span><span>🌈 经幡</span>
+</div>
+<div class="city-buttons">
+<a href="lj-qing.html" class="btn-primary lj-btn">🎮 风土人情 →</a>
+<a href="lj-food.html" class="btn-secondary lj-btn-s">🍜 风景美食 →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="city-section" id="bn">
+<div class="city-inner">
+<div class="city-header">
+<span class="city-icon">🌴</span>
+<h2>西双版纳 · Xishuangbanna</h2>
+<p class="city-subtitle">热带雨林 · 傣乡秘境</p>
+</div>
+<div class="city-content">
+<div class="city-image">
+<img src="https://images.unsplash.com/photo-1555400038-63f5ba517a47?w=900&h=560&fit=crop" alt="西双版纳">
+</div>
+<div class="city-info">
+<h3 style="color:#1b5e20">西双版纳</h3>
+<p>中国唯一的热带雨林自然保护区，傣族文化与东南亚风情交融。四季如夏的度假天堂。</p>
+<div class="city-tags">
+<span>🌲 热带雨林</span><span>🏯 曼听公园</span><span>🍌 热带水果</span>
+</div>
+<div class="city-buttons">
+<a href="bn-qing.html" class="btn-primary bn-btn">🎮 风土人情 →</a>
+<a href="bn-food.html" class="btn-secondary bn-btn-s">🍜 风景美食 →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="city-section" id="km">
+<div class="city-inner">
+<div class="city-header">
+<span class="city-icon">🌻</span>
+<h2>昆明 · Kunming</h2>
+<p class="city-subtitle">春城 · 四季鲜花不断</p>
+</div>
+<div class="city-content">
+<div class="city-image">
+<img src="./kunming/昆明.jpg" alt="昆明">
+</div>
+<div class="city-info">
+<h3 style="color:#01579b">昆明</h3>
+<p>云南首府，年平均气温15℃。滇池海鸥、石林奇观、斗南花市、野生菌火锅。</p>
+<div class="city-tags">
+<span>🌻 滇池海鸥</span><span>🌼 斗南花市</span><span>🎄 野生菌火锅</span>
+</div>
+<div class="city-buttons">
+<a href="km-qing.html" class="btn-primary km-btn">🎮 风土人情 →</a>
+<a href="km-food.html" class="btn-secondary km-btn-s">🍜 风景美食 →</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>🌎 探索西南之美 · 一场穿越风物与美食的旅行 ✨  龚月媛23110941016</p>
+</footer>
+
 </body>
 </html>
